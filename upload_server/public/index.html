@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3D Printer File Upload</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>UPLOAD</h1>
+        <select id="printerSelect" onchange="updateUploadURL()">
+            <option value="10.50.50.1">Printer-1</option>
+            <option value="10.50.50.2">Printer-2</option>
+            <option value="10.50.50.3">Printer-3</option>
+            <option value="10.50.50.4">Printer-4</option>
+            <option value="10.50.50.5">Printer-5</option>
+            <option value="10.50.50.6">Printer-6</option>
+            <option value="10.50.50.7">Printer-7</option>
+            <!-- Add more printers as needed -->
+        </select>
+        <br><br>
+        <label for="printOption">Start Print:</label>
+        <select id="printOption">
+            <option value="false">No</option>
+            <option value="true">Yes</option>
+        </select>
+        <br><br>
+        <input type="file" id="fileUpload">
+        <br><br>
+        <button onclick="uploadFile()">Upload</button>
+    </div>
+    <script src="scripts.js"></script>
+</body>
+</html>
